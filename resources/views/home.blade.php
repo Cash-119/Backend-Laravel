@@ -5,47 +5,7 @@
     <meta name="viewport"
           content="width=device-width, initial-scale=1">
     <title>Galactic Archives</title>
-    <style>
-        body {
-            background: #0d0608;
-            color: #f0e6e6;
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
-            max-width: 700px;
-            margin: 40px auto;
-            padding: 0 20px;
-        }
-
-        h1 {
-            color: #e26868;
-            font-size: 42px;
-            line-height: 1.2;
-            text-transform: uppercase;
-            margin-bottom: 10px;
-        }
-
-        h2 {
-            color: #ff6b6b;
-            margin-top: 40px;
-        }
-
-        /* De rode lightsaber onder de titel */
-        .lightsaber {
-            height: 4px;
-            background: #d6f0ff;
-            border-radius: 2px;
-            box-shadow: 0 0 8px #ff0000, 0 0 20px #ff0000;
-            margin-bottom: 30px;
-        }
-
-        li {
-            margin-bottom: 10px;
-        }
-
-        strong {
-            color: #ffffff;
-        }
-    </style>
+    <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
     <h1>Galactic Archives</h1>
@@ -60,6 +20,7 @@
         Vader staat bekend om zijn zwarte harnas, diepe stem en angstaanjagende aanwezigheid. 
         Ondanks zijn rol als antagonist, blijft hij een complex personage met een tragisch verleden en innerlijke conflicten.
     </p>
+    <a href="/characters">Bekijk de personages</a>
 
     <h2>Planeten van de Sith</h2>
     <a href="/planets">Bekijk de planeten</a>
